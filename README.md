@@ -27,7 +27,8 @@ I specialize in developing practical software solutions, from business managemen
 | Project                 | Description                                                   | Status         |
 | ----------------------- | ------------------------------------------------------------- | -------------- |
 | **Vantage POS**         | Micro-SaaS Point of Sale and business management solution.    | In Development |
-| **LeadForge**              | An all-in-one lead generation and automation platform      | In Development |
+| **FitStack**            | A smart Gym app with performance tracking and AI integration  | In Development |
+| **LeadForge**           | An all-in-one lead generation and automation platform         | In Development |
 
 ---
 
