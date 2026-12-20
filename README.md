@@ -59,8 +59,8 @@ Other        SaaS Development · API Integration · Automation
 
 **Interested in building something together? Let's connect.**
 
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/essa-hassan-35821b253/)
-- GitHub: [@essahassan-dev](https://github.com/essahassan-dev)
+- LinkedIn: linkedin.com/in/essa-hassan-35821b253
+- GitHub: github.com/essahassan-dev
 
 ---
 
