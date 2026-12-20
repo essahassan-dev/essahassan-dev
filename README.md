@@ -2,13 +2,15 @@
 
 **Full Stack Developer · SaaS Builder · Digital Marketer**
 
-Building practical software solutions, SaaS products, and automation systems using modern web technologies.
+I build practical software solutions, SaaS products, and automation systems with modern web technologies.
+
+Open to Remote Roles & Relocation to Europe
 
 ---
 
 ## What I Build
 
-I focus on building functional, scalable web applications and business solutions.
+I build functional, scalable web applications and business solutions.
 
 - Full Stack Web Applications
 - SaaS & Micro-SaaS Products
