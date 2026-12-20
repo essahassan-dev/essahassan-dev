@@ -52,11 +52,6 @@ Other        SaaS Development · API Integration · Automation
 | FitStack              | MERN Stack     | Smart Gym App with AI Integration        |
 | LeadForge             | Full Stack     | Workflow and business process automation |
 
----
-
-## GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=essahassan-dev&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=essahassan-dev\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=essahassan-dev&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=essahassan-dev\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
 
 ---
 
